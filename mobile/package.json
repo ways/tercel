@@ -1,0 +1,20 @@
+{
+  "name": "inclinometer-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android wrapper for the 1980 Toyota Tercel inclinometer web app",
+  "scripts": {
+    "web:copy": "node scripts/web-copy.js",
+    "icons": "node assets/generate-icons.js && capacitor-assets generate --android --splashBackgroundColor #000000 --splashBackgroundColorDark #000000",
+    "init": "npm run web:copy && cap sync",
+    "build:apk": "npm run web:copy && cap sync && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.6.9",
+    "@capacitor/core": "7.6.9"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "3.0.5",
+    "@capacitor/cli": "7.6.9"
+  }
+}

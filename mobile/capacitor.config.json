@@ -1,0 +1,9 @@
+{
+  "appId": "no.falkp.inclinometer",
+  "appName": "Inclinometer",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#000000"
+  }
+}
