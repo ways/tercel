@@ -28,8 +28,16 @@
     position: fixed;
     width: 54px; height: 54px;
     border-radius: 50%;
-    background: #111; color: #fff;
+    background: #111;
+    color: #aaa;
     border: 1px solid #333;
+    font-family: 'Sui Generis', system-ui, sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     touch-action: manipulation;
     -webkit-touch-callout: none;
     -webkit-user-select: none; user-select: none;
@@ -99,8 +107,8 @@
 </head>
 <body>
 <canvas id="c"></canvas>
-<button id="calib" title="Calibrate pitch"></button>
-<button id="calib2" title="Calibrate roll"></button>
+<button id="calib" title="Calibrate pitch">SET</button>
+<button id="calib2" title="Calibrate roll">SET</button>
 <div id="start"><button id="startBtn">Start</button><div id="denied" class="hidden">Sensor access denied. Enable it in your browser settings, then tap Start again.</div></div>
 <div id="warn">&quot;WARNING-ACCURATE ONLY WHEN COMPLETELY STOPPED. DO NOT EXCEED 30 DEGREES.&quot;</div>
 
